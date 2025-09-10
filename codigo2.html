@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejemplo Responsivo con Flexbox</title>
+<style>
+body { margin: 0; font-family: sans-serif; }
+
+/* Contenedor flex */
+.contenedor {
+  display: flex;
+  flex-direction: row; /* por defecto en fila (pantallas grandes) */
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Cajas */
+.caja {
+  background: lightseagreen;
+  padding: 5%;
+  font-size: 2vw;
+  color: white;
+  flex: 1;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Pantallas chicas: se apilan en columna */
+@media (max-width: 600px) {
+  .contenedor {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <div class="caja">Este es un diseño responsivo</div>
+  <div class="caja">Caja número 2</div>
+  <div class="caja">Caja número 3</div>
+  <div class="caja">Caja número 4</div>
+</div>
+</body>
+</html>
